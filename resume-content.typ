@@ -39,8 +39,8 @@
     [Specified an async scrape architecture where a gateway separates admission from execution, SQS intake keeps slow scrapes from holding up others, and completion goes out as thin events. Lays the groundwork for splitting the service.],
     [Designed the service's capacity and failure model around measured load, moving to fewer, larger pods with a published capacity commitment, one cancellable deadline per request, and deploys that drain in-flight work.],
     [Led scraping security. Retired a legacy scraper with an open SSRF, cutting its cloud cost two-thirds, then moved enforcement to an egress proxy chosen over six alternatives, closing three critical researcher-reported vulnerabilities.],
-    [Defined how scraping quality is measured with a five-outcome availability metric and a replay harness that gates every pull request, then led the fixes it surfaced, raising extraction precision 22 points.],
-    [Set the split between measured extraction and LLM interpretation and specified the team's first LLM agent service on it, leading it to production in six weeks.],
+    [Defined how scraping quality is measured with a five-outcome availability metric and a replay harness that gates every build, then led the fixes it surfaced, raising extraction precision 22 points.],
+    [Set the split between measured extraction and LLM interpretation and designed the team's first LLM agent service on it, shipping it to production in six weeks.],
     [Built an agent-driven development workflow in Claude Code that takes work from ticket through design, implementation, tests, and review, and coached the team on it.],
   ),
 )
