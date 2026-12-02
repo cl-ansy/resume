@@ -18,12 +18,11 @@
 
 // -- Skills --
 #let skills = (
-  ("Languages", "JavaScript, TypeScript, Python, SQL, Bash"),
-  ("Frameworks", "React, Vue, Next.js, Astro, Vite, Flask, FastAPI, Node.js, Puppeteer, Vitest, Jest"),
+  ("Languages", "TypeScript, JavaScript (Node.js), Python, SQL, Bash"),
+  ("AI", "LLM agent services, LLM evaluation, Langfuse, Claude Code, MCP"),
+  ("Infrastructure", "AWS, Kubernetes, Kustomize, Docker, Linux, Datadog, Grafana, Prometheus, Splunk"),
+  ("Frameworks", "React, Next.js, Astro, Vite, FastAPI, Flask, Puppeteer, Vitest, Jest"),
   ("Data", "PostgreSQL, Redis, DynamoDB, S3"),
-  ("Infrastructure", "AWS, GCP, Linux, Docker, Kubernetes, Terraform, Grafana, Prometheus, Splunk"),
-  ("AI", "LLM agent services, LLM evaluation, Langfuse, Claude Code, MCP, agent-driven development workflows"),
-  ("Specializations", "Web security, platform architecture, performance engineering, observability, browser automation"),
 )
 
 // -- Experience --
