@@ -51,7 +51,7 @@
       title: "Software Engineering Leader, Secure Email Threat Defense",
       dates: [Jul 2021 -- Apr 2024],
       bullets: (
-        [Led the user-facing application as engineering manager and technical lead, owning its architecture and development across email threat analysis, data visualization, and service configuration.],
+        [Led the user-facing application as technical lead and engineering manager, owning its architecture and development across email threat analysis, data visualization, and service configuration.],
         [Built the application on Next.js deployed to AWS Fargate, with REST APIs on Lambda in Node and Python runtimes, backed by SQL and NoSQL databases.],
         [Led application security through penetration tests and incident response, and drove the product to SOC 2 and ISO 27001 compliance.],
         [Set up observability in Datadog for errors and performance with monthly reporting, and tracked user engagement through NPS and Google Analytics.],
