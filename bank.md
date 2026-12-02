@@ -11,7 +11,8 @@ Spare bullets that clear the bar but are not in `resume-content.typ`. Swap one i
 - Sized batch scraping from measured throughput (a 1M-URL batch drains in about 46 hours) and used it to justify producer-side admission control.
 - Proposed how teams outside the platform add custom extraction, with independently owned extractors behind explicit contracts, ruling out consumer-submitted scripts as a code-execution risk.
 - Designed a two-phase render wait shared by both scrape endpoints, separating fatal navigation timeouts from tolerable settle timeouts so every result reports how fully the page loaded.
-- Built automated evaluation that gates every build of the agent service with five source-grounded quality judges, and ran a model A/B test that cut latency 32%.
+- Ran a model A/B test on the LLM agent service that cut latency 32%, and moved model choice into config so the next swap needs no code change.
+- Set the split between measured extraction and LLM interpretation and designed the team's first LLM agent service on it, shipping it to production in six weeks.
 - Diagnosed the remaining accuracy misses as one ranking gap and led the fix, raising primary color precision 64 points.
 - Moved the LLM agent service to agent-scoped identity tokens instead of forwarding user credentials, so downstream services can enforce least privilege on agent traffic.
 - Designed a multi-page site archive format that stays plain MHTML. On an 8-page crawl, one archive was 37% smaller than separate files.

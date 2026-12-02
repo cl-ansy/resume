@@ -22,7 +22,7 @@
   ("Frameworks", "React, Vue, Next.js, Astro, Vite, Flask, FastAPI, Node.js, Puppeteer, Vitest, Jest"),
   ("Data", "PostgreSQL, Redis, DynamoDB, S3"),
   ("Infrastructure", "AWS, GCP, Linux, Docker, Kubernetes, Terraform, Grafana, Prometheus, Splunk"),
-  ("AI", "LLM agent services, LLM evaluation, Claude Code, MCP, agent-driven development workflows"),
+  ("AI", "LLM agent services, LLM evaluation, Langfuse, Claude Code, MCP, agent-driven development workflows"),
   ("Specializations", "Web security, platform architecture, performance engineering, observability, browser automation"),
 )
 
@@ -37,7 +37,7 @@
     [Replaced a browser clustering library that failed load tests with a custom browser manager and job queue (Node.js, Puppeteer, Kubernetes), raising capture success from 46% to 81% and cutting memory 63%.],
     [Designed archive replay, which captures each page once as MHTML and analyzes the stored copy, chosen over raw-HTML and WARC replay by measurement. Cut load time up to 88%.],
     [Made brand accuracy measurable with a replay harness that scores a human-verified reference set on every build and feeds product KPIs, then led the fixes, raising precision 22 points.],
-    [Set the split between measured extraction and LLM interpretation and designed the team's first LLM agent service on it, shipping it to production in six weeks.],
+    [Designed and shipped the team's first LLM agent service in Python in six weeks, with five custom, source-grounded judges that gate every build offline and score production traces online.],
     [Shipped a page-analysis API for an AI onboarding product outside the team, scoped in a day and in production two weeks later, replacing three loads of each customer's site with one.],
     [Led security for the platform. Retired a legacy scraper with an open SSRF, cutting its cloud cost two-thirds, then designed egress enforcement, chosen over six alternatives, that closed three critical researcher-reported vulnerabilities.],
     [Built an agent-driven development workflow in Claude Code that takes work from ticket through design, implementation, tests, and review, and coached the team on it.],
