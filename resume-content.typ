@@ -5,7 +5,7 @@
 
 // -- Contact --
 #let name = "Chris Lansing"
-#let location = "Atlanta, GA"
+#let location = "Atlanta, GA · Open to remote"
 #let email = "cslansin@gmail.com"
 #let website = "clansy.net"
 #let github = "github.com/cl-ansy"
@@ -13,7 +13,7 @@
 
 // -- Summary --
 #let summary = [
-  Software engineer and technical lead with 13+ years building secure, high-performance web products and the platform services behind them. Sets technical direction across teams and takes designs through to production, from platform architecture to LLM agent services. Core strengths in TypeScript, Python, cloud infrastructure, web security, and AI-assisted development. Looking for a Staff or Principal IC role at a product company, owning technical direction and platform strategy.
+  Software engineer and technical lead with 13+ years building secure, high-performance web products and the platform services behind them. Sets technical direction across teams and takes designs to production, from browser automation to LLM agent services. Looking for a Staff or Principal IC role at a product company.
 ]
 
 // -- Skills --
@@ -21,9 +21,9 @@
   ("Languages", "JavaScript, TypeScript, Python, SQL"),
   ("Frameworks", "React, Vue, Next.js, Astro, Vite, Flask, FastAPI, Node.js, Puppeteer, Vitest, Jest"),
   ("Data", "PostgreSQL, Redis, DynamoDB, S3"),
-  ("Infrastructure", "AWS, GCP, Docker, Kubernetes, Terraform, Grafana, Prometheus, Splunk, Jenkins, Git"),
+  ("Infrastructure", "AWS, GCP, Docker, Kubernetes, Terraform, Grafana, Prometheus, Splunk, Jenkins"),
   ("AI", "LLM agent services, LLM evaluation, Claude Code, MCP, agent-driven development workflows"),
-  ("Specializations", "Web Security, Platform Architecture, Performance Engineering, Observability, Browser Automation"),
+  ("Specializations", "Web security, platform architecture, performance engineering, observability, browser automation"),
 )
 
 // -- Experience --
@@ -33,14 +33,13 @@
   title: "Senior Software Engineer (Tech Lead), Mailchimp Brand Platform",
   dates: [Jun 2024 -- Present],
   bullets: (
-    [Took an inherited scraping prototype to a shared company platform, with a three-layer architecture (capture, analysis, consumer APIs) that consolidates 4+ teams' duplicate scrapers and serves six product surfaces.],
-    [Designed archive replay, capturing each page once as MHTML and replaying it at its true origin, and chose it over raw-HTML replay and WARC by side-by-side measurement. Cut load time up to 88%.],
-    [Replaced a third-party browser clustering library that failed load tests with a custom browser manager and job queue (Node.js, Puppeteer, Kubernetes), raising scrape success from 46% to 81% and cutting Chrome memory 63%.],
-    [Specified an async scrape architecture where a gateway separates admission from execution, SQS intake keeps slow scrapes from holding up others, and completion goes out as thin events. Lays the groundwork for splitting the service.],
-    [Designed the service's capacity and failure model around measured load, moving to fewer, larger pods with a published capacity commitment, one cancellable deadline per request, and deploys that drain in-flight work.],
-    [Led scraping security. Retired a legacy scraper with an open SSRF, cutting its cloud cost two-thirds, then moved enforcement to an egress proxy chosen over six alternatives, closing three critical researcher-reported vulnerabilities.],
-    [Defined how scraping quality is measured with a five-outcome availability metric and a replay harness that gates every build, then led the fixes it surfaced, raising extraction precision 22 points.],
+    [Grew an inherited website-analysis prototype into a shared company platform with a three-layer architecture (capture, analysis, consumer APIs) that consolidates 4+ teams' scrapers and serves six product surfaces.],
+    [Replaced a browser clustering library that failed load tests with a custom browser manager and job queue (Node.js, Puppeteer, Kubernetes), raising capture success from 46% to 81% and cutting memory 63%.],
+    [Designed archive replay, which captures each page once as MHTML and analyzes the stored copy, chosen over raw-HTML and WARC replay by measurement. Cut load time up to 88%.],
+    [Made brand accuracy measurable with a replay harness that scores a human-verified reference set on every build and feeds product KPIs, then led the fixes, raising precision 22 points.],
     [Set the split between measured extraction and LLM interpretation and designed the team's first LLM agent service on it, shipping it to production in six weeks.],
+    [Shipped a page-analysis API for an AI onboarding product outside the team, scoped in a day and in production two weeks later, replacing three loads of each customer's site with one.],
+    [Led security for the platform. Retired a legacy scraper with an open SSRF, cutting its cloud cost two-thirds, then designed egress enforcement, chosen over six alternatives, that closed three critical researcher-reported vulnerabilities.],
     [Built an agent-driven development workflow in Claude Code that takes work from ticket through design, implementation, tests, and review, and coached the team on it.],
   ),
 )
@@ -53,19 +52,19 @@
       title: "Software Engineering Leader, Secure Email Threat Defense",
       dates: [Jul 2021 -- Apr 2024],
       bullets: (
-        [Dual-hatted as engineering manager and technical lead, owning architecture and development of the user-facing application: data visualization, email threat analysis, and service configuration.],
+        [Led the user-facing application as engineering manager and technical lead, owning its architecture and development across email threat analysis, data visualization, and service configuration.],
         [Built the application on Next.js deployed to AWS Fargate, with REST APIs on Lambda in Node and Python runtimes, backed by SQL and NoSQL databases.],
-        [Led application security: oversaw penetration tests, coordinated incident response, and drove the product to SOC2 and ISO27001 compliance.],
-        [Implemented observability with Datadog: error logging, performance monitoring, and monthly reporting. Tracked user engagement via NPS and Google Analytics.],
+        [Led application security through penetration tests and incident response, and drove the product to SOC 2 and ISO 27001 compliance.],
+        [Set up observability in Datadog for errors and performance with monthly reporting, and tracked user engagement through NPS and Google Analytics.],
       ),
     ),
     (
       title: "Senior Software Engineer, Secure Network Analytics",
       dates: [Apr 2019 -- Jul 2021],
       bullets: (
-        [Led API and frontend teams building React-based network data visualizations with Redux and d3.],
+        [Led API and frontend teams building React-based network data visualizations with Redux and D3.],
         [Created a shared React component library adopted across the organization for design consistency.],
-        [Built self-hosted Node.js servers for content delivery and on-premise REST API deployments.],
+        [Built self-hosted Node.js servers for content delivery and on-premises REST API deployments.],
       ),
     ),
   ),
@@ -77,7 +76,7 @@
   title: "Senior Software Engineer",
   dates: [Sep 2017 -- Apr 2019],
   bullets: (
-    [Led development of the core video engagement product: HLS/DASH streaming, real-time chat, and SSR with Next.js optimized for third-party embedding.],
+    [Led development of the core video engagement product, with HLS and DASH streaming, real-time chat, and Next.js server rendering built for third-party embedding.],
     [Contributed to open-source HLS and DASH streaming libraries.],
   ),
 )
@@ -110,10 +109,5 @@
   school: "Georgia Southern University",
   degree: "Bachelor of Science in Computer Science",
   year: "2013",
-)
-
-// -- Certifications --
-#let certifications = (
-  ("GIAC Certified Incident Handler (GCIH)", "2019"),
 )
 

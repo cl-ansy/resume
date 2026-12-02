@@ -4,6 +4,8 @@
 
 #import "resume-content.typ": *
 
+#set document(title: "Chris Lansing - Resume", author: "Chris Lansing")
+
 // -- Colors --
 #let accent = rgb("#2d5a88")
 #let subtle = luma(100)
@@ -28,7 +30,7 @@
 }
 
 // -- Job header (single role) --
-#let job-header(j) = {
+#let job-header(j) = block(sticky: true, {
   v(3pt)
   grid(
     columns: (1fr, auto),
@@ -44,11 +46,11 @@
     text(size: 9pt, fill: subtle)[#j.dates],
   )
   v(1pt)
-}
+})
 
 // -- Role sub-header (for multi-role companies) --
-#let role-header(role) = {
-  v(2pt)
+#let role-header(role, first: false) = block(sticky: true, {
+  v(if first { -5pt } else { 2pt })
   grid(
     columns: (1fr, auto),
     align: (left, right),
@@ -56,10 +58,10 @@
     text(size: 9pt, fill: subtle)[#role.dates],
   )
   v(1pt)
-}
+})
 
 // -- Company header (no title/dates) --
-#let company-header(j) = {
+#let company-header(j) = block(sticky: true, {
   v(3pt)
   grid(
     columns: (1fr, auto),
@@ -67,7 +69,7 @@
     text(size: 10pt, weight: "bold")[#j.company],
     text(size: 9pt, fill: subtle)[#j.location],
   )
-}
+})
 
 // -- Simple header --
 #let entry(label, right-text) = {
@@ -111,11 +113,14 @@
 // -- Skills --
 = Skills
 
+#block[
+#set par(justify: false)
 #grid(
   columns: (120pt, 1fr),
   row-gutter: 5pt,
   ..skills.map(((label, value)) => (text(weight: "bold")[#label], text[#value])).flatten(),
 )
+]
 
 // -- Experience --
 = Experience
@@ -124,8 +129,8 @@
   if "roles" in j {
     // Multi-role company (e.g. Cisco)
     company-header(j)
-    for role in j.roles {
-      role-header(role)
+    for (k, role) in j.roles.enumerate() {
+      role-header(role, first: k == 0)
       for bullet in role.bullets {
         [- #bullet]
       }
@@ -145,11 +150,4 @@
 #entry(education.school, education.year)
 #v(-3pt)
 #text(size: 9pt, style: "italic")[#education.degree]
-
-// -- Certifications --
-= Certifications
-
-#for (label, year) in certifications {
-  entry(label, year)
-}
 

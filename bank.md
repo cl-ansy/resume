@@ -4,7 +4,8 @@ Spare bullets that clear the bar but are not in `resume-content.typ`. Swap one i
 
 ## Intuit
 
-- Split the scrape pipeline so one page load feeds per-purpose analysis pipelines, and shipped a page-analysis API on it for an AI onboarding product, replacing three loads of each site with one.
+- Specified an async scrape architecture where a gateway separates admission from execution, SQS intake keeps slow scrapes from holding up others, and completion goes out as thin events. Lays the groundwork for splitting the service.
+- Designed the service's capacity and failure model around measured load, moving to fewer, larger pods with a published capacity commitment, one cancellable deadline per request, and deploys that drain in-flight work.
 - Grew the scraping service into a cross-team platform dependency for customer identification (30-50 TPS), data science AI inference, and AI brand voice extraction.
 - Drew the ownership boundary for the v2 scraping API, where the scraper suggests, the downstream service owns the record, and content-derived asset ids stay stable across re-scrapes.
 - Sized batch scraping from measured throughput (a 1M-URL batch drains in about 46 hours) and used it to justify producer-side admission control.
